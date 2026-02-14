@@ -1,0 +1,198 @@
+:root {
+  --bg-start: #0b1020;
+  --bg-mid: #121a33;
+  --bg-end: #0a0f1a;
+  --glass: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.15);
+  --accent: #4fd1c5;
+  --accent-2: #63b3ed;
+  --text-main: #f4f6fb;
+  --text-muted: #b3b9c6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  background: radial-gradient(circle at top, var(--bg-mid), var(--bg-start));
+  color: var(--text-main);
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.bg-orb {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  filter: blur(20px);
+  opacity: 0.4;
+  z-index: 0;
+}
+
+.orb-1 {
+  top: 8%;
+  left: 5%;
+  background: radial-gradient(circle, rgba(79, 209, 197, 0.6), transparent 60%);
+}
+
+.orb-2 {
+  top: 35%;
+  right: 8%;
+  background: radial-gradient(circle, rgba(99, 179, 237, 0.6), transparent 60%);
+}
+
+.orb-3 {
+  bottom: 10%;
+  left: 15%;
+  background: radial-gradient(circle, rgba(129, 140, 248, 0.5), transparent 60%);
+}
+
+.glass-nav {
+  background: rgba(10, 15, 26, 0.7);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.hero-section {
+  padding: 140px 0 80px;
+  position: relative;
+  z-index: 1;
+}
+
+.section {
+  padding: 80px 0;
+  position: relative;
+  z-index: 1;
+}
+
+.section-heading {
+  margin-bottom: 40px;
+  max-width: 700px;
+}
+
+.section-heading h2 {
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.text-muted-hero,
+.section-heading p {
+  color: var(--text-muted);
+}
+
+.eyebrow {
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.85rem;
+}
+
+.glass-card {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 40px rgba(10, 15, 26, 0.35);
+  padding: 24px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 30px 60px rgba(10, 15, 26, 0.45);
+}
+
+.hero-card {
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.skill-card h6,
+.project-card h5 {
+  margin-bottom: 16px;
+}
+
+.progress {
+  height: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  border-radius: 20px;
+}
+
+.project-card p {
+  color: var(--text-muted);
+}
+
+.project-card .tech-stack {
+  font-weight: 600;
+  color: var(--accent-2);
+}
+
+.social-icons a {
+  color: var(--text-main);
+  font-size: 1.4rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: var(--accent);
+  transform: translateY(-3px);
+}
+
+.btn-primary {
+  background: linear-gradient(120deg, var(--accent), var(--accent-2));
+  border: none;
+}
+
+.btn-outline-light {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.form-control,
+.form-control:focus {
+  background: rgba(15, 20, 35, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--text-main);
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.footer {
+  padding: 30px 0 40px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(10, 15, 26, 0.85);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 991px) {
+  .hero-section {
+    padding-top: 120px;
+  }
+}
