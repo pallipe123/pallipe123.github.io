@@ -3,7 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio | IoT & Machine Learning Developer</title>
+    <title>Portfolio | Susmitha Pallipe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
       rel="stylesheet"
@@ -23,7 +29,7 @@
 
     <nav class="navbar navbar-expand-lg navbar-dark glass-nav fixed-top">
       <div class="container">
-        <a class="navbar-brand" href="#hero">Susmitha</a>
+        <a class="navbar-brand" href="#hero">SP</a>
         <button
           class="navbar-toggler"
           type="button"
@@ -37,8 +43,10 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav ms-auto gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
             <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
             <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
             <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
             <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
           </ul>
@@ -50,65 +58,87 @@
       <div class="container">
         <div class="row align-items-center">
           <div class="col-lg-7">
-            <p class="eyebrow">Hello, I am</p>
-            <h1 class="display-4 fw-bold mb-3">Susmitha Pallipe</h1>
+            <p class="eyebrow">Portfolio</p>
+            <h1 class="hero-name mb-3">Susmitha Pallipe</h1>
+            <p class="hero-tagline mb-3" id="typing-text" aria-live="polite"></p>
             <p class="lead text-muted-hero mb-4">
-
+              Building AI + IoT solutions for smart agriculture.
             </p>
             <div class="d-flex flex-wrap gap-3 mb-4">
               <a class="btn btn-primary btn-lg" href="#projects">View Projects</a>
-              <a class="btn btn-outline-light btn-lg" href="SusmithaResume.pdf" download>
-                Download Resume
+              <a
+                class="btn btn-outline-light btn-lg"
+                href="https://github.com/pallipe123"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
               </a>
             </div>
             <div class="d-flex gap-3 social-icons">
               <a
                 href="https://www.linkedin.com/in/susmitha-pallipe-ab33bb306/"
                 aria-label="LinkedIn"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 <i class="bi bi-linkedin"></i>
               </a>
-              <a href="https://github.com/pallipe123" aria-label="GitHub">
+              <a
+                href="https://github.com/pallipe123"
+                aria-label="GitHub"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <i class="bi bi-github"></i>
+              </a>
+              <a href="mailto:pallipesusmitha@gmail.com" aria-label="Gmail">
+                <i class="bi bi-envelope-fill"></i>
               </a>
             </div>
           </div>
           <div class="col-lg-5 mt-5 mt-lg-0">
             <div class="hero-card glass-card">
-              <h5 class="mb-3">Building smart systems</h5>
-              <p class="mb-0">
-                I design intelligent IoT products and apply machine learning to
-                deliver measurable impact across agriculture and automation.
-              </p>
+              <p class="hero-card-label mb-2">Current Focus</p>
+              <h5 class="mb-3">AI + IoT for Climate-Resilient Farming</h5>
+              <ul class="hero-points mb-0">
+                <li>Sensor-driven crop monitoring pipelines</li>
+                <li>Predictive models for yield and disease risk</li>
+                <li>Cloud-connected decision dashboards</li>
+              </ul>
             </div>
           </div>
         </div>
       </div>
     </header>
 
-    <section id="about" class="section">
+    <section id="about" class="section about-section">
       <div class="container">
-        <div class="section-heading">
-          <h2>About Me</h2>
+        <div class="section-heading mb-4">
+          <h2>About</h2>
           <p>
-            I am a B.Tech student with a strong interest in IoT and Machine Learning,
-            focused on developing practical and intelligent systems for smart
-            agriculture and automation.
+            I build practical AI and IoT systems that translate field data into clear decisions for smarter agriculture.
           </p>
         </div>
-        <div class="row g-4 align-items-center">
-
-          <div class="col-lg-7">
-            <div class="glass-card p-4">
-              <p class="mb-0">
-                I have built projects that integrate sensor-based data collection, cloud
-                platforms, and machine learning models to enable real-time monitoring and
-                data-driven decision-making. I am passionate about applying technology to
-                solve real-world problems and continuously learning to strengthen my skills
-                in both hardware and software integration.
-              </p>
-            </div>
-          </div>
+        <div class="about-grid">
+          <article class="glass-card about-card">
+            <h4>What I Build</h4>
+            <p class="mb-0">
+              End-to-end solutions that connect sensors, cloud data pipelines, and prediction models for real-time agricultural insights.
+            </p>
+          </article>
+          <article class="glass-card about-card">
+            <h4>How I Work</h4>
+            <p class="mb-0">
+              I focus on production-minded prototypes: clean interfaces, measurable outcomes, and maintainable code suitable for teams and hackathons.
+            </p>
+          </article>
+          <article class="glass-card about-card">
+            <h4>Current Goal</h4>
+            <p class="mb-0">
+              Collaborate on AI + IoT products that improve crop health monitoring, irrigation efficiency, and yield forecasting.
+            </p>
+          </article>
         </div>
       </div>
     </section>
@@ -117,41 +147,66 @@
       <div class="container">
         <div class="section-heading">
           <h2>Skills</h2>
-          <p>Technical strengths built around AI, IoT, and data-driven products.</p>
+          <p>
+            Core technologies I use to build clean, practical, and scalable solutions.
+          </p>
         </div>
         <div class="row g-4">
-          <div class="col-md-6 col-lg-3">
-            <div class="skill-card glass-card">
+          <div class="col-6 col-md-3">
+            <article class="skill-card glass-card">
+              <i class="bi bi-filetype-py stack-icon"></i>
               <h6>Python</h6>
-              <div class="progress">
-                <div class="progress-bar" style="width: 90%"></div>
-              </div>
-            </div>
+            </article>
           </div>
-          <div class="col-md-6 col-lg-3">
-            <div class="skill-card glass-card">
-              <h6>Machine Learning</h6>
-              <div class="progress">
-                <div class="progress-bar" style="width: 50%"></div>
-              </div>
-            </div>
+          <div class="col-6 col-md-3">
+            <article class="skill-card glass-card">
+              <i class="bi bi-filetype-html stack-icon"></i>
+              <h6>HTML</h6>
+            </article>
           </div>
-          <div class="col-md-6 col-lg-3">
-            <div class="skill-card glass-card">
-              <h6>Flask</h6>
-              <div class="progress">
-                <div class="progress-bar" style="width: 30%"></div>
-              </div>
-            </div>
+          <div class="col-6 col-md-3">
+            <article class="skill-card glass-card">
+              <i class="bi bi-filetype-js stack-icon"></i>
+              <h6>JavaScript</h6>
+            </article>
           </div>
-          <div class="col-md-6 col-lg-3">
-            <div class="skill-card glass-card">
-              <h6>Firebase</h6>
-              <div class="progress">
-                <div class="progress-bar" style="width:40%"></div>
-              </div>
-            </div>
+          <div class="col-6 col-md-3">
+            <article class="skill-card glass-card">
+              <i class="bi bi-filetype-css stack-icon"></i>
+              <h6>CSS</h6>
+            </article>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="hobbies" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Hobbies</h2>
+          <p>Interests that keep me creative, curious, and continuously learning.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="hobby-card glass-card">
+              <i class="bi bi-flower1 stack-icon"></i>
+              <h6>Plant Gardening</h6>
+              <p class="mb-0">I enjoy growing plants.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="hobby-card glass-card">
+              <i class="bi bi-book stack-icon"></i>
+              <h6>Reading Books</h6>
+              <p class="mb-0">I enjoy reading to expand perspectives.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="hobby-card glass-card">
+              <i class="bi bi-cpu stack-icon"></i>
+              <h6>Exploring AI &amp; IoT Projects</h6>
+              <p class="mb-0">I like experimenting with practical ideas.</p>
+            </article>
           </div>
         </div>
       </div>
@@ -160,42 +215,83 @@
     <section id="projects" class="section">
       <div class="container">
         <div class="section-heading">
-          <h2>Projects</h2>
-          <p>Selected work that combines sensors, models, and live insights.</p>
+          <h2>Featured Projects</h2>
+          <p>
+            Selected solutions that combine machine intelligence, IoT sensing, and practical field impact.
+          </p>
         </div>
         <div class="row g-4">
-          <div class="col-md-6 col-lg-4">
-            <div class="project-card glass-card">
-              <h5>Smart Irrigation Recommendation System</h5>
+          <div class="col-md-6">
+            <article class="project-card glass-card">
+              <div class="project-preview project-preview-1"></div>
+              <h5>Smart Irrigation Dashboard</h5>
               <p>
-                ML-driven irrigation scheduling using sensor inputs and weather
-                forecasts to optimize water usage.
+                Sensor and weather-informed dashboard that helps optimize irrigation schedules and reduce water waste.
               </p>
-              <p class="tech-stack">Python, ML, Flask, IoT</p>
-              <a class="btn btn-outline-light" href="#">View Project in Github</a>
-            </div>
+              <div class="project-tags">
+                <span>Python</span><span>IoT</span><span>Dashboard</span>
+              </div>
+              <a
+                class="btn btn-outline-light"
+                href="https://github.com/search?q=smart+irrigation+dashboard+user%3Apallipe123&type=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+            </article>
           </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="project-card glass-card">
-              <h5>Crop Yield Prediction</h5>
+          <div class="col-md-6">
+            <article class="project-card glass-card">
+              <div class="project-preview project-preview-2"></div>
+              <h5>Crop Yield Prediction System</h5>
               <p>
-                Predictive model to estimate crop yields using soil, climate, and
-                satellite data.
+                Predictive system for estimating yield outcomes using historical climate, soil, and environmental inputs.
               </p>
-              <p class="tech-stack">Python, Data Analysis, ML</p>
-              <a class="btn btn-outline-light" href="#">View Project in Github</a>
-            </div>
+              <div class="project-tags">
+                <span>Machine Learning</span><span>Python</span><span>Analytics</span>
+              </div>
+              <a
+                class="btn btn-outline-light"
+                href="https://github.com/search?q=crop+yield+prediction+user%3Apallipe123&type=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+            </article>
           </div>
-          <div class="col-md-6 col-lg-4">
-            <div class="project-card glass-card">
-              <h5>Soil Moisture Monitoring (IoT)</h5>
+          <div class="col-md-6">
+            <article class="project-card glass-card">
+              <div class="project-preview project-preview-3"></div>
+              <h5>Disease Progression Risk Predictor</h5>
               <p>
-                Real-time monitoring with NodeMCU sensors and dashboards for
-                continuous soil insights.
+                AI-assisted predictor that estimates crop disease progression risk to support proactive farm decisions.
               </p>
-              <p class="tech-stack">NodeMCU, Firebase, Dashboard</p>
-              <a class="btn btn-outline-light" href="#">View Project</a>
-            </div>
+              <div class="project-tags">
+                <span>AI</span><span>Classification</span><span>Health Risk</span>
+              </div>
+              <a
+                class="btn btn-outline-light"
+                href="https://github.com/search?q=disease+progression+risk+predictor+user%3Apallipe123&type=repositories"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+            </article>
+          </div>
+          <div class="col-md-6">
+            <article class="project-card glass-card">
+              <div class="project-preview project-preview-4"></div>
+              <h5>Satellite + IoT Soil Moisture Analysis (EPICS)</h5>
+              <p>
+                Integrating satellite imagery and IoT field observations for in-situ soil moisture analysis in agriculture.
+              </p>
+              <div class="project-tags">
+                <span>Remote Sensing</span><span>IoT</span><span>EPICS</span>
+              </div>
+            </article>
           </div>
         </div>
       </div>
@@ -205,59 +301,42 @@
       <div class="container">
         <div class="section-heading">
           <h2>Contact</h2>
-          <p>Let us build something impactful together.</p>
+          <p>Open to internships, collaborations, and impactful product opportunities.</p>
         </div>
-        <div class="row g-4">
-          <div class="col-lg-5">
-            <div class="glass-card p-4">
-              <h6 class="mb-3">Get in touch</h6>
-              <p class="mb-2"><strong>Email:</strong> pallipesusmitha@gmail.com</p>
-              <p class="mb-3">
-                <strong>LinkedIn:</strong>
-                <a href="https://www.linkedin.com/in/susmitha-pallipe-ab33bb306/">
-                  linkedin.com/in/susmitha-pallipe-ab33bb306
-                </a>
-              </p>
-              <div class="d-flex gap-3 social-icons">
-                <a
-                  href="https://www.linkedin.com/in/susmitha-pallipe-ab33bb306/"
-                  aria-label="LinkedIn"
-                >
-                  <i class="bi bi-linkedin"></i>
-                </a>
-                <a href="https://github.com/pallipe123" aria-label="GitHub">
-                  <i class="bi bi-github"></i>
-                </a>
-              </div>
+        <div class="contact-grid">
+          <a
+            class="contact-card glass-card"
+            href="https://github.com/pallipe123"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+          >
+            <i class="bi bi-github"></i>
+            <div>
+              <h6>GitHub</h6>
+              <p class="mb-0">github.com/pallipe123</p>
             </div>
-          </div>
-          <div class="col-lg-7">
-            <form class="glass-card p-4">
-              <div class="row g-3">
-                <div class="col-md-6">
-                  <label class="form-label">Name</label>
-                  <input type="text" class="form-control" placeholder="Your name" />
-                </div>
-                <div class="col-md-6">
-                  <label class="form-label">Email</label>
-                  <input type="email" class="form-control" placeholder="you@email.com" />
-                </div>
-                <div class="col-12">
-                  <label class="form-label">Message</label>
-                  <textarea
-                    class="form-control"
-                    rows="4"
-                    placeholder="Tell me about your project"
-                  ></textarea>
-                </div>
-                <div class="col-12">
-                  <button type="button" class="btn btn-primary w-100">
-                    Send Message
-                  </button>
-                </div>
-              </div>
-            </form>
-          </div>
+          </a>
+          <a
+            class="contact-card glass-card"
+            href="https://www.linkedin.com/in/susmitha-pallipe-ab33bb306/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+          >
+            <i class="bi bi-linkedin"></i>
+            <div>
+              <h6>LinkedIn</h6>
+              <p class="mb-0">susmitha-pallipe-ab33bb306</p>
+            </div>
+          </a>
+          <a class="contact-card glass-card" href="mailto:pallipesusmitha@gmail.com" aria-label="Email">
+            <i class="bi bi-envelope-fill"></i>
+            <div>
+              <h6>Email</h6>
+              <p class="mb-0">pallipesusmitha@gmail.com</p>
+            </div>
+          </a>
         </div>
       </div>
     </section>
@@ -269,15 +348,27 @@
           <a
             href="https://www.linkedin.com/in/susmitha-pallipe-ab33bb306/"
             aria-label="LinkedIn"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <i class="bi bi-linkedin"></i>
           </a>
-          <a href="https://github.com/pallipe123" aria-label="GitHub">
+          <a
+            href="https://github.com/pallipe123"
+            aria-label="GitHub"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <i class="bi bi-github"></i>
           </a>
         </div>
       </div>
     </footer>
+
+    <a class="resume-float" href="SusmithaResume.pdf" download aria-label="Download Resume">
+      <i class="bi bi-file-earmark-arrow-down"></i>
+      Resume
+    </a>
 
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
